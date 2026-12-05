@@ -10,7 +10,8 @@ window.SITE = {
 
   /* ---------- Contact details (used across the whole site) ---------- */
   contact: {
-    whatsapp: "96877900100",                 // WhatsApp number, digits only (no + or spaces)
+    whatsapp: "96877909010",                 // WhatsApp number, digits only (no + or spaces)
+    whatsappDisplay: "+968 77 90 90 10",
     phones: [
       { display: "+968 77 900 100", tel: "+96877900100" },
       { display: "+968 77 90 90 10", tel: "+96877909010" },
@@ -35,35 +36,38 @@ window.SITE = {
       heroC1: "100% Omani Owned", heroC2: "In-House Equipment Fleet", heroC3: "Delivering Projects Across Oman",
 
       chEyebrow: "Chairman's message",
-      chTitle: "Building a more resilient, prosperous and sustainable Oman.",
-      chP1: "Since our establishment in 2007, Maulam Safnan Trading &amp; Co. L.L.C. has grown through a steadfast commitment to engineering excellence, integrity and quality, evolving into a trusted Omani EPC contractor specializing in water infrastructure, civil construction and electromechanical engineering. We take pride in contributing to the Sultanate’s infrastructure development; strengthening water security and delivering reliable engineering solutions that support economic growth and enhance the quality of life of our communities.",
-      chP2: "Inspired by the visionary leadership of His Majesty Sultan Haitham bin Tarik and the aspirations of Oman Vision 2040, we remain committed to sustainable development, environmental stewardship, technological innovation, national talent development and enhancing In-Country Value. As we look towards the future, we will continue to strengthen our capabilities, foster lasting partnerships and uphold the highest standards of quality and safety. With the continued trust of our clients, partners and dedicated workforce, we aspire to build a more resilient, prosperous and sustainable Oman for generations to come.",
+      chTitle: "Chairman's Message",
+      chSub: "A Legacy of Excellence, A Vision for the Future",
+      chP1: "Since our establishment in 2007, Maulam Safnan Trading &amp; Co. L.L.C. has grown through a steadfast commitment to engineering excellence, integrity and quality, evolving into a trusted Omani EPC contractor specializing in water infrastructure, civil construction and electromechanical engineering. We take pride in contributing to the Sultanate’s infrastructure development, strengthening water security and delivering reliable engineering solutions that support economic growth and enhance the quality of life of our communities.",
+      chP2: "Guided by the national aspirations and strategic objectives of Oman Vision 2040, we remain committed to sustainable development, environmental stewardship, technological innovation, national talent development and enhancing In-Country Value. As we look towards the future, we will continue to strengthen our capabilities, foster lasting partnerships and uphold the highest standards of quality and safety. With the continued trust of our clients, partners and dedicated workforce, we aspire to build a more resilient, prosperous and sustainable Oman for generations to come.",
       chName: "Zahran Khamis Al Barashdi",
       chRole: "Chairman &amp; CEO<br>Maulam Safnan Trading &amp; Co. L.L.C.",
       chEst: "Established",
 
       svEyebrow: "Our Services",
-      svTitle: "Built on expertise and driven by excellence.",
-      svLead: "We deliver integrated EPC solutions across water infrastructure, civil and electromechanical engineering, driven by quality, innovation and sustainability.",
+      svTitle: "Our Services",
+      svLead: "Integrated engineering and construction solutions across multiple disciplines.",
 
       whyEyebrow: "Why Choose Us",
-      whyTitle: "Built on experience, driven by excellence and committed to Oman's progress.",
+      whyTitle: "Why Choose Us",
+      whyLead: "Built on experience, driven by excellence and backed by proven capabilities.",
       whySwipe: "Swipe to explore more strengths",
 
       prEyebrow: "Flagship Projects",
-      prTitle: "Delivering water infrastructure for Nama Water Services across Oman.",
+      prTitle: "Flagship Projects",
+      prLead: "Delivering essential infrastructure across the Sultanate of Oman.",
       prAll: "All projects", prOngoing: "Ongoing", prCompleted: "Completed",
       lblValue: "Contract value", lblDuration: "Contract duration", lblStatus: "Status",
       lblFinish: "Finish date", lblStart: "Start date", lblClient: "Client",
       stOngoing: "Ongoing", stCompleted: "Completed", currency: "OMR",
 
       ceEyebrow: "Certifications",
-      ceTitle: "Registered, certified and compliant.",
+      ceTitle: "Certifications",
       ceLead: "Our registrations and internationally recognised ISO management system certifications.",
       ceValid: "Valid until", ceView: "View certificate", cePages: "pages",
 
       ctEyebrow: "Contact Us",
-      ctTitle: "Let's discuss your project.",
+      ctTitle: "Contact Us",
       ctLead: "Visit our office in Azaiba, call us, or send your enquiry on WhatsApp.",
       ctAddrK: "Office address",
       ctAddrV: "Al Nahda Tower 2, Floor 2, Office 6<br>P.O. Box 1828, P.C. 130<br>Azaiba, Muscat, Sultanate of Oman",
@@ -92,35 +96,37 @@ window.SITE = {
       heroC1: "مملوكة لعُمانيين بنسبة 100%", heroC2: "أسطول معدات خاص بنا", heroC3: "ننفّذ المشاريع في أنحاء السلطنة",
 
       chEyebrow: "كلمة رئيس مجلس الإدارة",
-      chTitle: "نحو عُمان أكثر مرونة وازدهاراً واستدامة.",
+      chTitle: "كلمة رئيس مجلس الإدارة",
+      chSub: "إرثٌ من التميّز ورؤيةٌ للمستقبل",
       chP1: "منذ تأسيسها عام 2007، نمت معالم صفنان للتجارة والمقاولات ش.م.م بفضل التزامها الراسخ بالتميّز الهندسي والنزاهة والجودة، لتصبح مقاولاً عُمانياً موثوقاً في مجال الهندسة والتوريد والإنشاء، متخصصاً في البنية الأساسية للمياه والإنشاءات المدنية والهندسة الكهروميكانيكية. ونفخر بإسهامنا في تطوير البنية الأساسية للسلطنة، وتعزيز الأمن المائي، وتقديم حلول هندسية موثوقة تدعم النمو الاقتصادي وترتقي بجودة حياة مجتمعاتنا.",
-      chP2: "واستلهاماً من الرؤية الحكيمة لحضرة صاحب الجلالة السلطان هيثم بن طارق المعظم وتطلعات رؤية عُمان 2040، نواصل التزامنا بالتنمية المستدامة، وحماية البيئة، والابتكار التقني، وتنمية الكفاءات الوطنية، وتعزيز القيمة المحلية المضافة. وفيما نتطلع إلى المستقبل، سنواصل تعزيز قدراتنا، وبناء شراكات دائمة، والالتزام بأعلى معايير الجودة والسلامة. وبثقة عملائنا وشركائنا وكوادرنا المخلصة، نطمح إلى بناء عُمان أكثر مرونة وازدهاراً واستدامة للأجيال القادمة.",
+      chP2: "واسترشاداً بالتطلعات الوطنية والأهداف الاستراتيجية لرؤية عُمان 2040، نواصل التزامنا بالتنمية المستدامة، وحماية البيئة، والابتكار التقني، وتنمية الكفاءات الوطنية، وتعزيز القيمة المحلية المضافة. وفيما نتطلع إلى المستقبل، سنواصل تعزيز قدراتنا، وبناء شراكات دائمة، والالتزام بأعلى معايير الجودة والسلامة. وبثقة عملائنا وشركائنا وكوادرنا المخلصة، نطمح إلى بناء عُمان أكثر مرونة وازدهاراً واستدامة للأجيال القادمة.",
       chName: "زهران خميس البراشدي",
       chRole: "رئيس مجلس الإدارة والرئيس التنفيذي<br>معالم صفنان للتجارة والمقاولات ش.م.م",
-      chEst: "تأسست عام",
 
       svEyebrow: "خدماتنا",
-      svTitle: "قائمة على الخبرة، يقودها التميّز.",
-      svLead: "نقدّم حلولاً متكاملة في الهندسة والتوريد والإنشاء تشمل البنية الأساسية للمياه والهندسة المدنية والكهروميكانيكية، مدفوعين بالجودة والابتكار والاستدامة.",
+      svTitle: "خدماتنا",
+      svLead: "حلول هندسية وإنشائية متكاملة عبر تخصصات متعددة.",
 
       whyEyebrow: "لماذا تختارنا",
-      whyTitle: "قائمة على الخبرة، يقودها التميّز، وملتزمة بتقدّم عُمان.",
+      whyTitle: "لماذا تختارنا",
+      whyLead: "قائمة على الخبرة، يقودها التميّز، ومدعومة بقدرات مثبتة.",
       whySwipe: "اسحب لاستعراض المزيد من نقاط قوتنا",
 
       prEyebrow: "مشاريعنا الرئيسية",
-      prTitle: "ننفّذ مشاريع البنية الأساسية للمياه لصالح نماء لخدمات المياه في أنحاء عُمان.",
+      prTitle: "مشاريعنا الرئيسية",
+      prLead: "ننفّذ مشاريع البنية الأساسية الحيوية في أنحاء سلطنة عُمان.",
       prAll: "جميع المشاريع", prOngoing: "قيد التنفيذ", prCompleted: "مكتملة",
       lblValue: "قيمة العقد", lblDuration: "مدة العقد", lblStatus: "الحالة",
       lblFinish: "تاريخ الانتهاء", lblStart: "تاريخ البدء", lblClient: "العميل",
       stOngoing: "قيد التنفيذ", stCompleted: "مكتمل", currency: "ر.ع.",
 
       ceEyebrow: "الشهادات",
-      ceTitle: "مسجّلون ومعتمدون وملتزمون.",
+      ceTitle: "الشهادات",
       ceLead: "تسجيلاتنا الرسمية وشهادات أنظمة الإدارة ISO المعترف بها دولياً.",
       ceValid: "صالحة حتى", ceView: "عرض الشهادة", cePages: "صفحات",
 
       ctEyebrow: "اتصل بنا",
-      ctTitle: "لنناقش مشروعك.",
+      ctTitle: "اتصل بنا",
       ctLead: "زورونا في مكتبنا بالعذيبة، أو اتصلوا بنا، أو أرسلوا استفساركم عبر واتساب.",
       ctAddrK: "عنوان المكتب",
       ctAddrV: "برج النهضة 2، الطابق 2، مكتب 6<br>ص.ب 1828، الرمز البريدي 130<br>العذيبة، مسقط، سلطنة عُمان",
@@ -223,7 +229,7 @@ window.SITE = {
     },
     {
       status: "ongoing", img: "assets/img/prj-o3.jpg", ref: "T/2556959/2024",
-      title: { en: "Transporting, Distributing and Uploading of 200 m³ of Water per Day from Tanker Filling Station in Al Sarahat (Wilayat Al Khaboura) and Al Sahame TFS in Wilayat Saham to TFS in Al Korea Village, Wilayat Saham, Al Batinah North Governorate", ar: "نقل وتوزيع وتفريغ 200 م³ من المياه يومياً من محطة تعبئة الصهاريج بالسرحات (ولاية الخابورة) ومحطة الصحامي بولاية صحم إلى محطة تعبئة الصهاريج بقرية الكوريا في ولاية صحم بمحافظة شمال الباطنة" },
+      title: { en: "Transporting and delivery of 200 m³ of Water per Day from TFS in Al Sarahat and Al Sahame to TFS in Al Korea Village, Wilayat Saham, Al Batinah North Governorate", ar: "نقل وتوصيل 200 م³ من المياه يومياً من محطتي تعبئة الصهاريج بالسرحات والصحامي إلى محطة تعبئة الصهاريج بقرية الكوريا، ولاية صحم، محافظة شمال الباطنة" },
       type: { en: "Water Supply by Tankers", ar: "توريد المياه بالصهاريج" },
       desc: { en: "Supplying water from two tanker filling stations in Wilayat Khaboura and Saham to tanker filling stations in villages in Wilayat Saham on a daily basis for 3 years.", ar: "توريد المياه يومياً من محطتي تعبئة صهاريج في ولايتي الخابورة وصحم إلى محطات تعبئة الصهاريج في قرى ولاية صحم لمدة 3 سنوات." },
       value: "150,500.000", duration: { en: "3 Years", ar: "3 سنوات" }, start: "13.10.2024", finish: "13.05.2027"
@@ -233,20 +239,20 @@ window.SITE = {
       title: { en: "Construction of Water Network in Sharqia North Governorate", ar: "إنشاء شبكة مياه في محافظة شمال الشرقية" },
       type: { en: "Water network – supply, installation, testing & commissioning", ar: "شبكة مياه – توريد وتركيب واختبار وتشغيل" },
       desc: { en: "Construction of water distribution network of DN 200, DN 100, OD 225, OD 180, OD 110, OD 63 and OD 32 mm sizes for approx. 37 km, house connection works, construction of chambers, installation of pumps, flowmeters, etc.", ar: "إنشاء شبكة توزيع مياه بأقطار DN 200 وDN 100 وOD 225 وOD 180 وOD 110 وOD 63 وOD 32 مم بطول يقارب 37 كم، مع أعمال التوصيلات المنزلية وإنشاء الغرف وتركيب المضخات وعدادات التدفق وغيرها." },
-      value: "624,313.900", duration: { en: "2 Years", ar: "سنتان" }, start: "13.06.2023", finish: "12.06.2025"
+      value: "624,300.000", duration: { en: "2 Years", ar: "سنتان" }, start: "13.06.2023", finish: "12.06.2025"
     },
     {
       status: "completed", img: "assets/img/prj-c2.jpg", ref: "T/2450056/2022",
       title: { en: "Construction of Water Distribution Network and House Connections in Adh-Dhahira Governorate", ar: "إنشاء شبكة توزيع المياه والتوصيلات المنزلية في محافظة الظاهرة" },
       type: { en: "Water network – supply, installation, testing & commissioning", ar: "شبكة مياه – توريد وتركيب واختبار وتشغيل" },
       desc: { en: "Construction of water distribution network of OD 315, DN 100, OD 225, OD 160 and OD 110 for approx. 20 km, construction of chambers, installation of valves, etc.", ar: "إنشاء شبكة توزيع مياه بأقطار OD 315 وDN 100 وOD 225 وOD 160 وOD 110 بطول يقارب 20 كم، مع إنشاء الغرف وتركيب الصمامات وغيرها." },
-      value: "296,335.050", duration: { en: "2 Years", ar: "سنتان" }, start: "13.06.2023", finish: "14.03.2025"
+      value: "296,350.000", duration: { en: "2 Years", ar: "سنتان" }, start: "13.06.2023", finish: "14.03.2025"
     },
     {
       status: "completed", img: "assets/img/prj-c4.jpg", ref: "T/2566961/2024",
-      title: { en: "Transporting, Distributing and Uploading of 200 m³ Water per Day from the Tankers Filling Station at Al Mawalih in Suhar to the Tanks of the Water Network of Sham Village, Wilayat Suhar, for Three Years", ar: "نقل وتوزيع وتفريغ 200 م³ من المياه يومياً من محطة تعبئة الصهاريج بالموالح في صحار إلى خزانات شبكة المياه بقرية شام في ولاية صحار لمدة ثلاث سنوات" },
+      title: { en: "Transporting, Distributing and delivery of 200 m³ Water per Day from the Tankers Filling Station at Al Mawalih in Suhar to the Tanks of the Water Network of Sham Village, Wilayat Suhar, for Three Years", ar: "نقل وتوزيع وتوصيل 200 م³ من المياه يومياً من محطة تعبئة الصهاريج بالموالح في صحار إلى خزانات شبكة المياه بقرية شام في ولاية صحار لمدة ثلاث سنوات" },
       type: { en: "Water Supply by Tankers", ar: "توريد المياه بالصهاريج" },
-      desc: { en: "Transporting, distributing and uploading of 200 m³ water per day from the tankers filling station at Al Mawalih in Suhar to the tanks of the water network of Sham village in the Wilayat of Suhar.", ar: "نقل وتوزيع وتفريغ 200 م³ من المياه يومياً من محطة تعبئة الصهاريج بالموالح في صحار إلى خزانات شبكة المياه بقرية شام في ولاية صحار." },
+      desc: { en: "Transporting, distributing and delivery of 200 m³ water per day from the tankers filling station at Al Mawalih in Suhar to the tanks of the water network of Sham village in the Wilayat of Suhar.", ar: "نقل وتوزيع وتوصيل 200 م³ من المياه يومياً من محطة تعبئة الصهاريج بالموالح في صحار إلى خزانات شبكة المياه بقرية شام في ولاية صحار." },
       value: "220,000.000", duration: { en: "—", ar: "—" }, start: "01.05.2024", finish: "01.01.2025"
     },
     {

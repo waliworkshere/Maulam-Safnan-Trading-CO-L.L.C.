@@ -32,7 +32,7 @@
 
   /* ---------- contact details ---------- */
   const waBase = 'https://wa.me/' + C.whatsapp;
-  const waDisplay = '+' + C.whatsapp.replace(/^968(\d{2})(\d{3})(\d{3})$/, '968 $1 $2 $3');
+  const waDisplay = C.whatsappDisplay || ('+' + C.whatsapp);
   function applyContacts() {
     $$('[data-wa]').forEach(a => a.href = waBase);
     $$('[data-wa-msg]').forEach(a => a.href = waBase + '?text=' + encodeURIComponent(T('waMsg')));
@@ -127,21 +127,41 @@
   function perView() { const c = track.querySelector('.wcard'); return c ? Math.max(1, Math.round(track.clientWidth / (c.getBoundingClientRect().width + 20))) : 3; }
   function pos() { return Math.abs(track.scrollLeft); }
   function updateWhy() {
-    const max = track.scrollWidth - track.clientWidth - 2;
-    prev.disabled = pos() <= 2; next.disabled = pos() >= max;
     const pages = Math.max(1, S.why.length - perView() + 1);
     const cur = Math.min(pages - 1, Math.round(pos() / step()));
     if (dots.children.length !== pages) dots.innerHTML = Array.from({ length: pages }, () => '<i></i>').join('');
     [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
   }
   const dir = () => (document.documentElement.dir === 'rtl' ? -1 : 1);
-  prev.addEventListener('click', () => track.scrollBy({ left: -step() * dir() }));
-  next.addEventListener('click', () => track.scrollBy({ left: step() * dir() }));
+  const atEnd = () => pos() >= track.scrollWidth - track.clientWidth - 4;
+  const atStart = () => pos() <= 4;
+  // loops: past the last card goes back to the first, and before the first goes to the last
+  function go(d) {
+    if (d > 0 && atEnd()) track.scrollTo({ left: 0 });
+    else if (d < 0 && atStart()) track.scrollTo({ left: (track.scrollWidth - track.clientWidth) * dir() });
+    else track.scrollBy({ left: step() * d * dir() });
+  }
+  prev.addEventListener('click', () => { go(-1); restart(); });
+  next.addEventListener('click', () => { go(1); restart(); });
+  dots.addEventListener('click', e => {
+    const i = [...dots.children].indexOf(e.target); if (i < 0) return;
+    track.scrollTo({ left: i * step() * dir() }); restart();
+  });
+  // slideshow: moves on every 4 seconds; pauses while the visitor hovers, touches or tabs into it
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timer = null, paused = false, inView = false;
+  function restart() { clearInterval(timer); if (!reduced) timer = setInterval(() => { if (!paused && inView && !document.hidden) go(1); }, 4000); }
+  const whySec = $('#why');
+  ['mouseenter', 'focusin', 'touchstart'].forEach(ev => whySec.addEventListener(ev, () => paused = true, { passive: true }));
+  ['mouseleave', 'focusout'].forEach(ev => whySec.addEventListener(ev, () => paused = false));
+  whySec.addEventListener('touchend', () => setTimeout(() => paused = false, 6000), { passive: true });
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => inView = es[0].isIntersecting, { threshold: .3 }).observe(whySec); else inView = true;
+  restart();
   track.addEventListener('scroll', () => requestAnimationFrame(updateWhy), { passive: true });
   addEventListener('resize', updateWhy);
   track.addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight') track.scrollBy({ left: step() });
-    if (e.key === 'ArrowLeft') track.scrollBy({ left: -step() });
+    if (e.key === 'ArrowRight') { go(dir()); restart(); }
+    if (e.key === 'ArrowLeft') { go(-dir()); restart(); }
   });
 
   /* ---------- certificate lightbox ---------- */
