@@ -63,23 +63,23 @@ window.SITE = {
 
       ceEyebrow: "Certifications",
       ceTitle: "Certifications",
-      ceLead: "Our registrations and internationally recognised ISO management system certifications.",
+      ceLead: "A testament to our credibility, capabilities, and commitment to quality and safety.",
       ceValid: "Valid until", ceView: "View certificate", cePages: "pages",
 
       ctEyebrow: "Contact Us",
       ctTitle: "Contact Us",
-      ctLead: "Visit our office in Azaiba, call us, or send your enquiry on WhatsApp.",
+      ctLead: "We welcome your enquiries and look forward to working with you.",
       ctAddrK: "Office address",
       ctAddrV: "Al Nahda Tower 2, Floor 2, Office 6<br>P.O. Box 1828, P.C. 130<br>Azaiba, Muscat, Sultanate of Oman",
       ctPhoneK: "Phone", ctEmailK: "Email", ctWebK: "Website", ctMapOpen: "Open in Google Maps",
       fmTitle: "Send us your enquiry", fmSub: "Fill in the form and it opens WhatsApp with your details ready to send.",
-      fmName: "Full name", fmCompany: "Company (optional)", fmPhone: "Phone", fmService: "Service",
-      fmOther: "Other", fmMsg: "Project details", fmMsgPh: "Briefly describe the work, location and timeline…",
+      fmName: "Full name", fmCompany: "Company (optional)", fmPhone: "Phone", fmService: "Topic",
+      fmOther: "Other", fmMsg: "Message", fmMsgPh: "Write your message…",
       fmSend: "Send on WhatsApp", fmNote: "Your message opens in WhatsApp, addressed to our office.",
       waMsg: "Hello Maulam Safnan, I would like to enquire about your services.",
       waTip: "Chat with us on WhatsApp",
       callNow: "Call now",
-      ftAbout: "Omani EPC contractor specializing in water infrastructure, civil construction and electromechanical engineering since 2007.",
+      ftAbout: "Engineering essential infrastructure and delivering integrated construction solutions across Oman since 2007.",
       ftLinks: "Quick links", ftContact: "Contact", ftCR: "CR No.", ftRights: "All rights reserved.",
       docTitle: "Maulam Safnan Trading & Co. L.L.C. | Water Infrastructure & EPC Contractor in Oman"
     },
@@ -122,23 +122,23 @@ window.SITE = {
 
       ceEyebrow: "الشهادات",
       ceTitle: "الشهادات",
-      ceLead: "تسجيلاتنا الرسمية وشهادات أنظمة الإدارة ISO المعترف بها دولياً.",
+      ceLead: "شاهدٌ على مصداقيتنا وقدراتنا والتزامنا بالجودة والسلامة.",
       ceValid: "صالحة حتى", ceView: "عرض الشهادة", cePages: "صفحات",
 
       ctEyebrow: "اتصل بنا",
       ctTitle: "اتصل بنا",
-      ctLead: "زورونا في مكتبنا بالعذيبة، أو اتصلوا بنا، أو أرسلوا استفساركم عبر واتساب.",
+      ctLead: "نرحّب باستفساراتكم ونتطلع إلى العمل معكم.",
       ctAddrK: "عنوان المكتب",
       ctAddrV: "برج النهضة 2، الطابق 2، مكتب 6<br>ص.ب 1828، الرمز البريدي 130<br>العذيبة، مسقط، سلطنة عُمان",
       ctPhoneK: "الهاتف", ctEmailK: "البريد الإلكتروني", ctWebK: "الموقع الإلكتروني", ctMapOpen: "افتح في خرائط جوجل",
       fmTitle: "أرسل لنا استفسارك", fmSub: "املأ النموذج ليفتح واتساب ببياناتك جاهزة للإرسال.",
-      fmName: "الاسم الكامل", fmCompany: "الشركة (اختياري)", fmPhone: "رقم الهاتف", fmService: "الخدمة",
-      fmOther: "أخرى", fmMsg: "تفاصيل المشروع", fmMsgPh: "صف العمل وموقعه والمدة المتوقعة باختصار…",
+      fmName: "الاسم الكامل", fmCompany: "الشركة (اختياري)", fmPhone: "رقم الهاتف", fmService: "الموضوع",
+      fmOther: "أخرى", fmMsg: "الرسالة", fmMsgPh: "اكتب رسالتك…",
       fmSend: "أرسل عبر واتساب", fmNote: "تُفتح رسالتك في واتساب موجّهة إلى مكتبنا.",
       waMsg: "مرحباً معالم صفنان، أود الاستفسار عن خدماتكم.",
       waTip: "تحدّث معنا عبر واتساب",
       callNow: "اتصل الآن",
-      ftAbout: "مقاول عُماني في مجال الهندسة والتوريد والإنشاء، متخصص في البنية الأساسية للمياه والإنشاءات المدنية والهندسة الكهروميكانيكية منذ عام 2007.",
+      ftAbout: "نهندس البنية الأساسية الحيوية ونقدّم حلولاً إنشائية متكاملة في أنحاء عُمان منذ عام 2007.",
       ftLinks: "روابط سريعة", ftContact: "تواصل معنا", ftCR: "س.ت", ftRights: "جميع الحقوق محفوظة.",
       docTitle: "معالم صفنان للتجارة والمقاولات ش.م.م | مقاول البنية الأساسية للمياه في عُمان"
     }
@@ -224,7 +224,7 @@ window.SITE = {
       status: "ongoing", img: "assets/img/prj-o2.jpg", ref: "T/2567961/2024",
       title: { en: "Rehabilitation of Mains and Distribution Pipelines at Wilayat Muttrah, Amirat & Quriyat", ar: "إعادة تأهيل الخطوط الرئيسية وخطوط التوزيع في ولايات مطرح والعامرات وقريات" },
       type: { en: "Rehabilitation of Water Network", ar: "إعادة تأهيل شبكة المياه" },
-      desc: { en: "Rehabilitation of distribution and house connection pipelines and associated works at Wilayat Amirat.", ar: "إعادة تأهيل خطوط التوزيع والتوصيلات المنزلية والأعمال المرتبطة بها في ولاية العامرات." },
+      desc: { en: "Rehabilitation of HDPE and DI water transmission, distribution and house connection pipelines, including replacement of valves, fittings and chambers, pressure testing, disinfection, and reinstatement of interlock paving, concrete and asphalt surfaces.", ar: "إعادة تأهيل خطوط نقل وتوزيع المياه والتوصيلات المنزلية من أنابيب HDPE والحديد المرن (DI)، بما يشمل استبدال الصمامات والقطع والغرف، واختبار الضغط، والتعقيم، وإعادة تأهيل أسطح الإنترلوك والخرسانة والأسفلت." },
       value: "400,000.000", duration: { en: "3 Years", ar: "3 سنوات" }, start: "23.07.2024", finish: "22.07.2027"
     },
     {
@@ -260,14 +260,14 @@ window.SITE = {
       title: { en: "Extension of Distribution Water Network in Al Amerat Wilayat – Phase (B)", ar: "توسعة شبكة توزيع المياه في ولاية العامرات – المرحلة (ب)" },
       type: { en: "Water network – supply, installation, testing & commissioning", ar: "شبكة مياه – توريد وتركيب واختبار وتشغيل" },
       desc: { en: "Extension of distribution network including construction of OD 225, OD 160, OD 110, etc. for a total length of 9 km. Installation of valves and chambers, house connection works.", ar: "توسعة شبكة التوزيع بما يشمل إنشاء خطوط OD 225 وOD 160 وOD 110 وغيرها بطول إجمالي 9 كم، وتركيب الصمامات والغرف وأعمال التوصيلات المنزلية." },
-      value: "281,824.930", duration: { en: "2 Years", ar: "سنتان" }, start: "12.08.2020", finish: "31.05.2022"
+      value: "281,825.000", duration: { en: "2 Years", ar: "سنتان" }, start: "12.08.2020", finish: "31.05.2022"
     },
     {
       status: "completed", img: "assets/img/prj-c6.jpg", ref: "Tender 05/2019",
       title: { en: "Distribution Water Network for Al Khashbah in Al Mudaybi", ar: "شبكة توزيع المياه في الخشبة بولاية المضيبي" },
       type: { en: "Water network – supply, installation, testing & commissioning", ar: "شبكة مياه – توريد وتركيب واختبار وتشغيل" },
       desc: { en: "Construction of distribution network and installation of valves, fittings and accessories. DI pipe DN 200, HDPE OD 225, OD 160, OD 110, total length of 21 km. Installation of valve chamber, buried valve, FH, AV, WO, etc.", ar: "إنشاء شبكة التوزيع وتركيب الصمامات والقطع والملحقات؛ أنابيب حديد مرن DN 200 وأنابيب HDPE بأقطار OD 225 وOD 160 وOD 110 بطول إجمالي 21 كم، مع تركيب غرف الصمامات والصمامات المدفونة وحنفيات الحريق وصمامات الهواء وصمامات التصريف وغيرها." },
-      value: "291,584.478", duration: { en: "1.5 Years", ar: "سنة ونصف" }, start: "11.05.2019", finish: "29.01.2021"
+      value: "291,585.000", duration: { en: "1.5 Years", ar: "سنة ونصف" }, start: "11.05.2019", finish: "29.01.2021"
     }
   ],
 
