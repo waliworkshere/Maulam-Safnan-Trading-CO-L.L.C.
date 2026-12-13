@@ -378,3 +378,6 @@ html[dir="rtl"] .wa-float .bubble{transform:translateX(-10px)}
   .brand .nm{max-width:140px}
   .brand .ar{display:none}
 }
+
+/* Header logo without the white tile (client request, 13 Dec 2026) */
+header.site .brand img{background:none;border-radius:0;padding:0}
