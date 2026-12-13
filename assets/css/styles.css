@@ -52,7 +52,7 @@ header.site.scrolled{background:rgba(6,27,45,.97);box-shadow:0 10px 26px -14px r
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:80px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
 .brand img{width:52px;height:52px;flex:none;object-fit:contain;background:#fff;border-radius:10px;padding:5px}
-.brand .nm{display:block;text-align:start;unicode-bidi:isolate;font-weight:700;font-size:1.02rem;color:#fff;letter-spacing:.01em;line-height:1.15;white-space:nowrap}
+.brand .nm{display:block;text-align:start;unicode-bidi:isolate;font-weight:700;font-size:2rem;color:#fff;letter-spacing:.01em;line-height:1.15;white-space:nowrap}
 .brand .ar{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.86rem;font-weight:600;color:#e3858b;margin-top:3px;white-space:nowrap}
 .links{display:flex;list-style:none;gap:24px;align-items:center}
 .links a{text-decoration:none;font-weight:500;font-size:.95rem;color:#b9cad6;padding:6px 0;position:relative}
