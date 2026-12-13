@@ -52,8 +52,8 @@ header.site.scrolled{background:rgba(6,27,45,.97);box-shadow:0 10px 26px -14px r
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:80px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
 .brand img{width:52px;height:52px;flex:none;object-fit:contain;background:#fff;border-radius:10px;padding:5px}
-.brand .nm{display:block;text-align:start;unicode-bidi:isolate;font-weight:700;font-size:1.02rem;color:#fff;letter-spacing:.01em;line-height:1.15;white-space:nowrap}
-.brand .ar{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.86rem;font-weight:600;color:#e3858b;margin-top:3px;white-space:nowrap}
+.brand .nm{display:block;text-align:start;unicode-bidi:isolate;font-weight:700;font-size:1.02rem;color:#fff;letter-spacing:.01em;line-height:1.1;white-space:nowrap}
+.brand .ar{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:1.32rem;font-weight:600;color:#e3858b;margin-top:-1px;line-height:1.15;white-space:nowrap}
 .links{display:flex;list-style:none;gap:24px;align-items:center}
 .links a{text-decoration:none;font-weight:500;font-size:.95rem;color:#b9cad6;padding:6px 0;position:relative}
 .links a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--cyan);transform:scaleX(0);transition:transform .2s}
@@ -329,8 +329,8 @@ html[dir="rtl"] .wa-float .bubble{transform:translateX(-10px)}
   .links{top:66px}
   .brand{gap:9px}
   .brand img{width:44px;height:44px;padding:4px}
-  .brand .nm{font-size:.78rem;white-space:normal;max-width:170px}
-  .brand .ar{font-size:.72rem}
+  .brand .nm{font-size:.9rem;white-space:normal;max-width:170px}
+  .brand .ar{font-size:.62rem;margin-top:1px}
   .lang{padding:6px 10px;font-size:.8rem}
   .hero{min-height:auto}
   .network{width:170%;left:-35%}
